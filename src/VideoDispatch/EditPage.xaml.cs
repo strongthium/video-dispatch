@@ -779,7 +779,7 @@ public sealed partial class EditPage : UserControl
         _stillLoad?.Cancel();
         _overLoad?.Cancel();
         _playing = true;
-        PlayIcon.Text = "";
+        PlayIcon.Text = "\uE769";
         OverStill.Opacity = 0;
         OpenSoundLayers();
         if (Panel.Project.Find(Panel.Position) is { } moment && await StartClipAsync(moment))
@@ -1033,7 +1033,7 @@ public sealed partial class EditPage : UserControl
         _player.Pause();
         _standby.Pause();
         PauseSoundLayers();
-        PlayIcon.Text = "";
+        PlayIcon.Text = "\uE768";
         if (was)
         {
             _stillKey = default;
