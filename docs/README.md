@@ -13,7 +13,7 @@ Every page of `video-dispatch`, with what each part of it does and how to use it
 ```
 1. Download video-dispatch-<version>-win-x64-needs-dotnet.zip from
    https://github.com/strongthium/video-dispatch/releases/latest and take video-dispatch.exe out of it.
-2. If it isn't installed, install the .NET 10 Desktop Runtime:
+2. If it isn't installed, install the .NET 10 Desktop Runtime or a later one:
    https://dotnet.microsoft.com/download/dotnet/10.0
 3. Register your own TikTok app and Google project, once (see Registering your apps).
 4. Start video-dispatch.exe. Under Accounts, enter each app's keys, press Save keys, then Connect.

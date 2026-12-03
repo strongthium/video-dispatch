@@ -13,7 +13,7 @@ later) and Windows 11, on x64 PCs.
 
 | | |
 |---|---|
-| **The .NET 10 Desktop Runtime** | from [dotnet.microsoft.com](https://dotnet.microsoft.com/download/dotnet/10.0). Microsoft Update keeps it patched. Without it, Windows offers to download it when the program starts |
+| **The .NET 10 Desktop Runtime or a later one** | from [dotnet.microsoft.com](https://dotnet.microsoft.com/download/dotnet/10.0). Microsoft Update keeps it patched. Without it, Windows offers to download it when the program starts |
 | **Windows' media tools** | part of Windows, and used to read videos, re-encode them and save edits. Editions without them, such as the N editions, need Microsoft's Media Feature Pack, or [FFmpeg](settings.md) instead |
 | **Your own TikTok app and Google project** | see [Registering your apps](registering-your-apps.md). There's no server of ours in between, so each user has their own |
 
