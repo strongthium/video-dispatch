@@ -283,12 +283,21 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
 <table>
   <tr>
     <td width="64" align="center" valign="top">
+      <a href="https://github.com/strongthium/cd-keeper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/cd.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/cd.svg" width="48" height="48" alt="Strongthium CD Keeper icon"></picture></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/strongthium/cd-keeper"><b>Strongthium CD Keeper</b></a><br>
+      <sub><b>CD ripper for Windows.</b> Audio CDs backed up to FLAC one after another, checked against CTDB and tagged from your own Music ID.</sub>
+    </td>
+    <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/emudhra-security-patch"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/certificate.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/certificate.svg" width="48" height="48" alt="Strongthium eMudhra Security Patch icon"></picture></a>
     </td>
     <td valign="top">
       <a href="https://github.com/strongthium/emudhra-security-patch"><b>Strongthium eMudhra Security Patch</b></a><br>
       <sub><b>Certificate trust-store patch for Windows and Linux.</b> Finds eMudhra's G3B and G3C intermediate CAs, and the roots above them, and distrusts them.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/folder-size"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/treemap.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/treemap.svg" width="48" height="48" alt="Strongthium Folder Size icon"></picture></a>
     </td>
@@ -296,8 +305,6 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/folder-size"><b>Strongthium Folder Size</b></a><br>
       <sub><b>Fast disk space analyzer for Windows.</b> Every folder added up, largest first, as a tree, a treemap, the largest files and the space by type.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/health-reminder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/pill.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/pill.svg" width="48" height="48" alt="Strongthium Health Reminder icon"></picture></a>
     </td>
@@ -305,6 +312,8 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/health-reminder"><b>Strongthium Health Reminder</b></a><br>
       <sub><b>Medication reminder, pill identifier and meal planner for Windows.</b> Insistent reminders of pills, meals and water, with a picture of the very pill to take.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/host-dossier"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/dossier.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/dossier.svg" width="48" height="48" alt="Strongthium Host Dossier icon"></picture></a>
     </td>
@@ -312,8 +321,6 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/host-dossier"><b>Strongthium Host Dossier</b></a><br>
       <sub><b>Domain and IP lookup tool for Windows and Linux.</b> WHOIS, DNS, TLS, open ports and every mail record of a domain or an address, in one report.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/music-id"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/music.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/music.svg" width="48" height="48" alt="Strongthium Music ID icon"></picture></a>
     </td>
@@ -321,6 +328,8 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/music-id"><b>Strongthium Music ID</b></a><br>
       <sub><b>Song identification server for Linux and Windows.</b> A song found by its fingerprint or its names, from MusicBrainz and AcoustID data kept on your own machine.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/outbound-watch"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/outbound.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/outbound.svg" width="48" height="48" alt="Strongthium Outbound Watch icon"></picture></a>
     </td>
@@ -328,8 +337,6 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/outbound-watch"><b>Strongthium Outbound Watch</b></a><br>
       <sub><b>Outbound connection monitor for Windows.</b> Where every program on your PC connects to, live and as history, and a warning when one goes somewhere new.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/raw-convert"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/camera.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/camera.svg" width="48" height="48" alt="Strongthium RAW Convert icon"></picture></a>
     </td>
@@ -337,6 +344,8 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/raw-convert"><b>Strongthium RAW Convert</b></a><br>
       <sub><b>Batch CR2 to PNG and TIFF converter for Windows.</b> Folders of Canon RAW photos made lossless PNG or TIFF at full size, with the date, camera and GPS kept.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/webdav-server"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/webdav.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/webdav.svg" width="48" height="48" alt="Strongthium WebDAV Server icon"></picture></a>
     </td>
@@ -344,8 +353,6 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/webdav-server"><b>Strongthium WebDAV Server</b></a><br>
       <sub><b>Self-hosted WebDAV server for Linux and Windows.</b> Files by user or by path, Nextcloud-compatible, with bans and IP, ASN and country whitelists.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/which-windows"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/usb.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/usb.svg" width="48" height="48" alt="Strongthium Which Windows icon"></picture></a>
     </td>
@@ -353,6 +360,8 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/which-windows"><b>Strongthium Which Windows</b></a><br>
       <sub><b>Windows installer USB and ISO version checker, for Windows.</b> Which Windows a setup USB drive or ISO installs: every edition, with its version, build and date.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/word-link"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/link.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/link.svg" width="48" height="48" alt="Strongthium Word Link icon"></picture></a>
     </td>
@@ -360,6 +369,8 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
       <a href="https://github.com/strongthium/word-link"><b>Strongthium Word Link</b></a><br>
       <sub><b>Clue finder for word-association party games, for Windows.</b> The board by colour in, a one-word clue out: the word that links the most of yours and keeps clear of the rest.</sub>
     </td>
+    <td></td>
+    <td></td>
   </tr>
 </table>
 
